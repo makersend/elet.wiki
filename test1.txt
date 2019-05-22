@@ -1,0 +1,157 @@
+No.     Time           Source                Destination           Protocol Length Info                                                            Leftover Capture Data
+     42 4.462769       50.13.2               host                  USB      36     URB_BULK out (completed)                                        04000400
+
+Frame 42: 36 bytes on wire (288 bits), 36 bytes captured (288 bits)
+    Encapsulation type: USB packets with Darwin (macOS, etc.) headers (182)
+    Arrival Time: May 22, 2019 09:47:28.000415000 EDT
+    [Time shift for this packet: 0.000000000 seconds]
+    Epoch Time: 1558532848.000415000 seconds
+    [Time delta from previous captured frame: 0.000034000 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 4.462769000 seconds]
+    Frame Number: 42
+    Frame Length: 36 bytes (288 bits)
+    Capture Length: 36 bytes (288 bits)
+    [Frame is marked: True]
+    [Frame is ignored: False]
+    [Protocols in frame: usb]
+USB URB
+    [Source: 50.13.2]
+    [Destination: host]
+    Darwin header bcdVersion: 0x0100
+    Darwin header length: 32
+    Request type: COMPLETE (1)
+    I/O length [bytes]: 4
+    Request status: kIOReturnSuccess (0x00000000)
+    Isochronous transfer number of frames: 0
+    I/O ID: 0x000000000000801a
+    Device location ID: 0x14320000
+    Device speed: Full (1)
+    USB device index: 13
+    Endpoint address: 0x02
+    .... 0010 = Endpoint number: 2, Direction: OUT
+        0... .... = Direction: OUT (0)
+        .... 0010 = Endpoint number: 2
+    Endpoint transfer type: Bulk (2)
+    [Request in: 41]
+    [Time from request: 0.000034000 seconds]
+    [bInterfaceClass: Unknown (0xffff)]
+Leftover Capture Data: 04000400
+
+No.     Time           Source                Destination           Protocol Length Info                                                            Leftover Capture Data
+     43 4.485213       50.13.2               host                  USB      33     URB_BULK in (completed)                                         09
+
+Frame 43: 33 bytes on wire (264 bits), 33 bytes captured (264 bits)
+    Encapsulation type: USB packets with Darwin (macOS, etc.) headers (182)
+    Arrival Time: May 22, 2019 09:47:28.022859000 EDT
+    [Time shift for this packet: 0.000000000 seconds]
+    Epoch Time: 1558532848.022859000 seconds
+    [Time delta from previous captured frame: 0.022444000 seconds]
+    [Time delta from previous displayed frame: 0.022444000 seconds]
+    [Time since reference or first frame: 4.485213000 seconds]
+    Frame Number: 43
+    Frame Length: 33 bytes (264 bits)
+    Capture Length: 33 bytes (264 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: usb]
+USB URB
+    [Source: 50.13.2]
+    [Destination: host]
+    Darwin header bcdVersion: 0x0100
+    Darwin header length: 32
+    Request type: COMPLETE (1)
+    I/O length [bytes]: 1
+    Request status: kIOReturnSuccess (0x00000000)
+    Isochronous transfer number of frames: 0
+    I/O ID: 0x0000000000005c72
+    Device location ID: 0x14320000
+    Device speed: Full (1)
+    USB device index: 13
+    Endpoint address: 0x82
+    .... 0010 = Endpoint number: 2, Direction: IN
+        1... .... = Direction: IN (1)
+        .... 0010 = Endpoint number: 2
+    Endpoint transfer type: Bulk (2)
+    [bInterfaceClass: Unknown (0xffff)]
+Leftover Capture Data: 09
+
+No.     Time           Source                Destination           Protocol Length Info                                                            Leftover Capture Data
+     62 6.723949       50.13.2               host                  USB      36     URB_BULK out (completed)                                        05000400
+
+Frame 62: 36 bytes on wire (288 bits), 36 bytes captured (288 bits)
+    Encapsulation type: USB packets with Darwin (macOS, etc.) headers (182)
+    Arrival Time: May 22, 2019 09:47:30.261595000 EDT
+    [Time shift for this packet: 0.000000000 seconds]
+    Epoch Time: 1558532850.261595000 seconds
+    [Time delta from previous captured frame: 0.000045000 seconds]
+    [Time delta from previous displayed frame: 2.238736000 seconds]
+    [Time since reference or first frame: 6.723949000 seconds]
+    Frame Number: 62
+    Frame Length: 36 bytes (288 bits)
+    Capture Length: 36 bytes (288 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: usb]
+USB URB
+    [Source: 50.13.2]
+    [Destination: host]
+    Darwin header bcdVersion: 0x0100
+    Darwin header length: 32
+    Request type: COMPLETE (1)
+    I/O length [bytes]: 4
+    Request status: kIOReturnSuccess (0x00000000)
+    Isochronous transfer number of frames: 0
+    I/O ID: 0x000000000000802e
+    Device location ID: 0x14320000
+    Device speed: Full (1)
+    USB device index: 13
+    Endpoint address: 0x02
+    .... 0010 = Endpoint number: 2, Direction: OUT
+        0... .... = Direction: OUT (0)
+        .... 0010 = Endpoint number: 2
+    Endpoint transfer type: Bulk (2)
+    [Request in: 61]
+    [Time from request: 0.000045000 seconds]
+    [bInterfaceClass: Unknown (0xffff)]
+Leftover Capture Data: 05000400
+
+No.     Time           Source                Destination           Protocol Length Info                                                            Leftover Capture Data
+     63 6.746316       50.13.2               host                  USB      33     URB_BULK in (completed)                                         09
+
+Frame 63: 33 bytes on wire (264 bits), 33 bytes captured (264 bits)
+    Encapsulation type: USB packets with Darwin (macOS, etc.) headers (182)
+    Arrival Time: May 22, 2019 09:47:30.283962000 EDT
+    [Time shift for this packet: 0.000000000 seconds]
+    Epoch Time: 1558532850.283962000 seconds
+    [Time delta from previous captured frame: 0.022367000 seconds]
+    [Time delta from previous displayed frame: 0.022367000 seconds]
+    [Time since reference or first frame: 6.746316000 seconds]
+    Frame Number: 63
+    Frame Length: 33 bytes (264 bits)
+    Capture Length: 33 bytes (264 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: usb]
+USB URB
+    [Source: 50.13.2]
+    [Destination: host]
+    Darwin header bcdVersion: 0x0100
+    Darwin header length: 32
+    Request type: COMPLETE (1)
+    I/O length [bytes]: 1
+    Request status: kIOReturnSuccess (0x00000000)
+    Isochronous transfer number of frames: 0
+    I/O ID: 0x000000000000801c
+    Device location ID: 0x14320000
+    Device speed: Full (1)
+    USB device index: 13
+    Endpoint address: 0x82
+    .... 0010 = Endpoint number: 2, Direction: IN
+        1... .... = Direction: IN (1)
+        .... 0010 = Endpoint number: 2
+    Endpoint transfer type: Bulk (2)
+    [Request in: 44]
+    [Time from request: 2.261070000 seconds]
+    [bInterfaceClass: Unknown (0xffff)]
+Leftover Capture Data: 09
